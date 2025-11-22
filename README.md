@@ -40,6 +40,15 @@ LocalRepo/
 - Node.js application
 - Version control with Git
 
+## Usage
+
+This project demonstrates basic Node.js setup with Git version control. Start developing by modifying the files in the `src/` directory.
+
+## Contributing
+
+Feel free to make changes and improvements to this project.
+
 ## License
 
-MIT
+This project is open source and available under the MIT License.
+
