@@ -1,0 +1,13 @@
+{
+  "name": "localrepo",
+  "version": "1.0.0",
+  "description": "A local Node.js project",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "keywords": ["node", "local", "project"],
+  "author": "nishchaychougule-beep",
+  "license": "MIT"
+}
